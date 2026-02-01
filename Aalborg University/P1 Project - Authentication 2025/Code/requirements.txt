@@ -1,0 +1,10 @@
+mailjet-rest
+python-dotenv
+flask
+flask-bcrypt
+Flask
+gunicorn
+pyjwt 
+supabase
+bcrypt
+PyJWT

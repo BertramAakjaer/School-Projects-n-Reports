@@ -1,0 +1,1 @@
+CuSuite* test_calc_side_get_suite();
